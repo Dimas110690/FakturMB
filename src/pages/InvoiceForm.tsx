@@ -19,7 +19,7 @@ export default function InvoiceForm() {
   });
   
   const [items, setItems] = useState<InvoiceItem[]>([]);
-  const [taxRate, setTaxRate] = useState(11); // 11% PPN default in ID
+  const [taxRate, setTaxRate] = useState(0); // 0% PPN default in ID
   const [discountAmount, setDiscountAmount] = useState(0);
   const [notes, setNotes] = useState('');
 
